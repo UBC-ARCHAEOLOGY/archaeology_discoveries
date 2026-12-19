@@ -1,0 +1,76 @@
+---
+title: "考古报道补报：2026-11-28—12-19 | Archaeology update: 28 November–19 December 2026"
+---
+
+本期接续[11 月 24–27 日补报](2026-11-27.qmd)，覆盖北京时间 **11 月 28 日至 12 月 19 日**。田野工作、机构公布、论文发表与本站更新不是同一个日期；下文采用可核的来源日期，不从仅有日期的记录推算时刻。这是精选补报，不代表全球发现总数。正式档案、证据等级及暂定排名不变。
+
+This digest follows the [24–27 November update](2026-11-27.qmd) and covers **28 November to 19 December, Beijing time**. Fieldwork, official announcements, journal publication and website updates have separate dates. Dates follow the sources; a date alone is not used to infer an exact time. This is a selection, not a global census. Formal archive entries, evidence grades and provisional rankings are unchanged.
+
+## 田野公布 | Field announcements
+
+### 危地马拉佩滕：早期古典期王室墓葬 | Petén, Guatemala: Early Classic royal burials {#peten}
+
+**中文。** 危地马拉文化与体育部于 12 月 3 日公布霍尔穆尔项目 2025–2026 年田野成果：La Honradez 一座宫殿下有两座封闭的王室墓葬，团队同时公布了邻近 Chochkitam 的另一处考古情境。墓内器物与葬仪为讨论玛雅与特奥蒂瓦坎的联系提供新材料；器物相似本身不证明墓主来自墨西哥中部，也不能证明外来政权的统治。[危地马拉文化与体育部](https://noticias.mcd.gob.gt/2026/12/03/proyecto-arqueologico-holmul-descubren-nuevos-hallazgos-arqueologicos-en-la-honradez-y-chochkitam-de-la-civilizacion-maya/)
+
+**English.** On 3 December Guatemala’s Ministry of Culture and Sports announced results from the Holmul project’s 2025–2026 fieldwork. Two sealed royal tombs lay beneath a palace at La Honradez; the team separately reported a context at nearby Chochkitam. The burial assemblages give researchers new evidence with which to examine Maya–Teotihuacan connections. Similar objects alone do not demonstrate that a person came from central Mexico or that a foreign polity ruled the site. [Ministry announcement](https://noticias.mcd.gob.gt/2026/12/03/proyecto-arqueologico-holmul-descubren-nuevos-hallazgos-arqueologicos-en-la-honradez-y-chochkitam-de-la-civilizacion-maya/)
+
+### 埃及卢克索：第十七王朝官员墓 | Luxor, Egypt: tomb of a Seventeenth Dynasty official {#luxor}
+
+**中文。** 埃及国家信息服务局 12 月 12 日公布：埃及最高文物委员会与扎希·哈瓦斯基金会的联合队在卢克索西岸东阿萨西夫发掘出土地方官员 Teti Nefer 的墓葬和随葬品。这为材料相对较少的第十七王朝增添了一组有出土情境的资料。它与本站已收录的[埃及早王朝墓葬](../discoveries/08-egypt-early-dynastic-tombs.qmd)并非同一项目，不应合并；墓葬组合的进一步解释有待正式报告。[埃及国家信息服务局](https://sis.gov.eg/en/media-center/news/ancient-egyptian-governors-tomb-discovered-in-luxor/)
+
+**English.** Egypt’s State Information Service reported on 12 December that a joint mission of the Supreme Council of Antiquities and the Zahi Hawass Foundation recovered the tomb and funerary assemblage of local official Teti Nefer at Eastern Asasif on Luxor’s West Bank. The assemblage adds contextual evidence for the relatively poorly documented Seventeenth Dynasty. This is distinct from the [Early Dynastic tombs](../discoveries/08-egypt-early-dynastic-tombs.qmd) already in the archive. Interpretations of the assemblage await the excavation report. [State Information Service](https://sis.gov.eg/en/media-center/news/ancient-egyptian-governors-tomb-discovered-in-luxor/)
+
+### 中国山东：从旧石器地点到商代聚落 | Shandong, China: Late Pleistocene evidence and a Shang settlement {#shandong}
+
+**中文。** 12 月 14 日山东年度成果发布会公布五个项目。郯城黑龙潭的发掘补充了鲁南晚更新世石器与动物遗存，主要文化层约距今 4 万至 14 万年的说法属于初步年代框架；大钦岛东村的石制品与史前制玉材料为研究海岛利用和工艺提供线索，不能单凭同一地点出土就视为同期。济南裴家营西北遗址的围合设施与商代遗存值得和大辛庄比较，但仍需分别核查营建年代、功能及两处聚落的关系。这是年度田野成果公布，不是五个项目都在 12 月才发现。[山东省政府网站发布会摘要](https://xm.shandong.gov.cn/art/2026/12/15/art_24617_10382817.html)
+
+**English.** Five projects were presented at Shandong’s annual archaeology briefing on 14 December. Heilongtan adds stone artefacts and faunal remains to the Late Pleistocene record of southern Shandong; the reported range of approximately 40,000–140,000 years for the principal cultural layers is preliminary. Lithics and prehistoric jade-working material from Dongcun on Daqin Island raise questions about island use and craft, but their occurrence at one site does not establish contemporaneity. The enclosure features and Shang remains at Peijiaying Northwest merit comparison with Daxinzhuang; construction dates, function and relations between the settlements still need separate evidence. These were fieldwork results presented at a December briefing, not five discoveries all made in December. [Shandong government briefing summary](https://xm.shandong.gov.cn/art/2026/12/15/art_24617_10382817.html)
+
+### 中国河北：同一遗址的不同活动阶段 | Hebei, China: distinguishing phases within known sites {#hebei}
+
+**中文。** 河北省文化和旅游厅 12 月 14 日公布年度六项成果，涵盖蔚县暖泉的古湖滨地层、康保兴隆的旧新石器过渡期营地，以及平泉东山头从居住聚落到上下两层积石冢的三期框架等。东山头不是今年才发现：省文物局 9 月的综述记载其于 1990 年普查时发现。12 月增量宜写成阶段划分和田野成果汇报，不能把已有材料重新记为首次出土。[省文化和旅游厅](https://whly.hebei.gov.cn/c/2026-12-14/587333.html)；[省文物局 9 月回顾](https://wenwu.hebei.gov.cn/system/2026/09/20/030396144.shtml)
+
+**English.** Hebei’s Department of Culture and Tourism announced six annual results on 14 December. They include the ancient lakeshore sequence at Nuanquan, transitional Palaeolithic–Neolithic camps at Xinglong, and a three-phase sequence at Dongshantou, from settlement to lower and upper stone cairns. Dongshantou was not newly discovered this year: a September account by the provincial heritage authority dates its identification to a 1990 survey. The December contribution is the reported phasing and season results, not a first discovery. [Provincial announcement](https://whly.hebei.gov.cn/c/2026-12-14/587333.html); [September account](https://wenwu.hebei.gov.cn/system/2026/09/20/030396144.shtml)
+
+### 希腊德斯波蒂科岛：圣区建筑下的堆积 | Despotiko, Greece: deposits beneath a sanctuary building {#despotiko}
+
+**中文。** 希腊文化部 12 月 15 日公布曼德拉遗址 6–7 月的发掘。D 号建筑下较早的堆积中有餐饮陶器、饰物和近乎完整的青铜小马；小马初定为公元前 8 世纪末，科林斯工坊归属仍属推测。堆积包含不同时期的旧物，青铜马的年代不能直接当作建筑兴建时间。本项目不是本站[中希联合发掘阿西诺古城](../discoveries/11-arsinoe-china-greece.qmd)。[希腊文化部公告及图 8–9](https://www.culture.gov.gr/el/Information/SitePages/view.aspx?nID=5869)
+
+**English.** On 15 December Greece’s Ministry of Culture reported June–July fieldwork at Mandra. A deposit beneath Building D contained drinking and other pottery, ornaments and a nearly complete bronze horse. The figurine is tentatively dated to the late eighth century BCE; attribution to a Corinthian workshop remains provisional. The deposit mixes older material from different periods, so the horse does not directly date the building. This project is separate from the [Chinese–Greek work at Arsinoe](../discoveries/11-arsinoe-china-greece.qmd). [Ministry announcement, figs. 8–9](https://www.culture.gov.gr/el/Information/SitePages/view.aspx?nID=5869)
+
+## 论文与重新解释 | Publications and reinterpretation
+
+### 埃及阿布西尔：萨胡拉金字塔墓室 | Abusir, Egypt: the burial chamber of Sahura’s pyramid {#abusir}
+
+**中文。** Khaled 的论文于 11 月 30 日在线发表。保护与考古项目自 2019 年开始；先前被视为墓室的中央空间被重新识别为前室。此次论文详细报告西侧墓室、残存地面和三层人字形顶盖的构件、埋设内脏箱的凹坑，以及玄武岩石棺碎片。前室与库房在 2023 年已有论文，本次增量是西侧墓室的建筑及葬具证据，并非 12 月媒体报道时才发现整座金字塔或首次发表全部内部结构。[《Journal of Egyptian Archaeology》论文](https://doi.org/10.1177/03075133261496303)
+
+**English.** Khaled’s paper appeared online on 30 November. Conservation and archaeological work began in 2019; the central room previously taken for the burial chamber was identified as an antechamber. The new paper documents the western burial chamber, parts of its floor and three-layered gabled ceiling, a canopic-chest pit and fragments of a basalt sarcophagus. The antechamber and magazines were already the subject of 2023 publications. The increment is evidence for the western chamber and its burial equipment, not the discovery of the whole pyramid or the first publication of its entire interior in December. [Journal article](https://doi.org/10.1177/03075133261496303)
+
+### 中国塔里木盆地：绿洲扩展与水文约束 | Tarim Basin, China: oasis expansion and hydroclimate {#tarim}
+
+**中文。** 12 月 3 日发表的研究将绿洲变化放到水文气候与人类活动的共同背景下，提出人类对水资源的管理使部分绿洲扩展超出单凭气候所能解释的范围，并讨论其与丝绸之路繁荣的关系。这是对区域长期变化的新解释，不是发现了一处新遗址；区域尺度的关联不能直接证明每处聚落的灌溉制度，也不能把贸易兴衰归于单一因素。[《Nature Communications》论文](https://www.nature.com/articles/s41467-026-80011-y)
+
+**English.** A study published on 3 December examines oasis change in relation to both hydroclimate and human activity. It argues that water management helped some Tarim oases expand beyond what climate alone would predict and discusses implications for Silk Road prosperity. This is a regional reinterpretation, not discovery of a new site. Regional associations do not reveal the irrigation arrangements at every settlement or establish one cause of changing trade. [Nature Communications article](https://www.nature.com/articles/s41467-026-80011-y)
+
+### 沙特阿拉伯北部：新石器时代遗构中的芳香植物残留 | Northern Saudi Arabia: aromatic plant residues in a Neolithic monument {#arabia}
+
+**中文。** 12 月 7 日马普地球人类学研究所发布的研究摘要介绍了 Jebel Dhaya 的 mustatil 石构遗迹。研究团队根据残留物的化学分析及其考古情境，提出约公元前 4800 年有人在此加热或燃烧黄连木属树脂及针叶树材料。它为仪式中使用芳香植物的做法提供了早期证据；具体仪式含义、所有原料来源以及是否已经形成香料贸易网络，并不能由残留物单独确定。[研究机构公告](https://www.gea.mpg.de/258279/oldest-known-incense)；[论文](https://doi.org/10.1073/pnas.2620708123)
+
+**English.** On 7 December the Max Planck Institute of Geoanthropology summarized research on a mustatil stone monument at Jebel Dhaya. Residue chemistry and archaeological context support the authors’ interpretation that Pistacia resin and conifer material were heated or burned there around 4800 BCE. This is early evidence of aromatic plant use in a ritual setting. The residues alone do not establish the ritual’s meaning, the origin of all ingredients or the existence of an incense trade network. [Institute release](https://www.gea.mpg.de/258279/oldest-known-incense); [journal article](https://doi.org/10.1073/pnas.2620708123)
+
+### 埃塞俄比亚：约 260 万年前的大型动物利用 | Ethiopia: large-animal processing around 2.6 million years ago {#ethiopia}
+
+**中文。** Braun 等 12 月 9 日发表的研究将约 260 万年前的象类遗骸、骨面切割痕及同一情境的石制品放在一起分析。意义在于能把石器活动与一处大型动物处理现场对应起来，而不仅是发现石器与动物化石。该处材料支持早期人类处理象类遗骸，但不能直接判定是主动捕猎还是获得了既有尸体，也不能据此推定其他早期人群的饮食结构。[《Nature》论文](https://doi.org/10.1038/s41586-026-11386-7)
+
+**English.** Published on 9 December, Braun and colleagues’ study considers elephant remains, cut marks and stone artefacts in an approximately 2.6-million-year-old context together. Its contribution is to link stone-tool activity to processing a large animal at a particular locality, rather than simply reporting tools and faunal remains. The evidence supports processing of the carcass but does not directly establish how it was acquired or the diets of other early hominin groups. [Nature article](https://doi.org/10.1038/s41586-026-11386-7)
+
+### 巴西亚马孙：原住民族的埋藏发酵食品 | Brazilian Amazon: Indigenous fermented foods stored underground {#amazon}
+
+**中文。** 马普研究所 12 月 10 日介绍 Furquim 等发表于《Science》的研究。团队结合放射性碳测年、淀粉粒、脂质与显微结构，分析当地称为 pães-de-índio 的食物遗存；早期样品至少可追溯约 750 年。研究支持使用木薯等本地植物制作并埋藏保存食物的解释，不等同于发现了小麦烘焙技术，也不能据此给整个亚马孙的食物传统断代。这与本站[亚马孙土方工程](../discoveries/17-amazon-earthworks.qmd)是不同的证据与研究问题。[马普研究所公告及原论文链接](https://www.gea.mpg.de/260024/ancient-bread-in-amazon-rainforest)
+
+**English.** On 10 December the Max Planck Institute described Furquim and colleagues’ study in *Science*. The team combined radiocarbon dating, starch grains, lipids and microscopy to investigate foods known locally as pães-de-índio. The oldest studied examples date back at least 750 years. The findings support the preparation and underground storage of foods made with local plants such as manioc. They do not indicate wheat baking or date the entire Amazonian food tradition. This is a different body of evidence and research question from the [Amazonian earthworks](../discoveries/17-amazon-earthworks.qmd) already in the archive. [Institute release and original article link](https://www.gea.mpg.de/260024/ancient-bread-in-amazon-rainforest)
+
+## 去重与后续核查 | Deduplication and follow-up
+
+- 广西龙穿洞、穿山洞的人牙论文已在[上期补报](2026-11-27.qmd#guangxi-homo)单列；[云南蝙蝠洞条目](../discoveries/04-denisovans-yunnan.qmd#related-guangxi-2026-11)已有跨地区比较链接。不是同一批材料，不重复收录，也不并入蝙蝠洞的论文栏。 / The Guangxi teeth were covered separately in the [preceding digest](2026-11-27.qmd#guangxi-homo) and are cross-linked from [Bianfu Cave](../discoveries/04-denisovans-yunnan.qmd#related-guangxi-2026-11). They are not the same specimens and are not counted or filed as another Bianfu publication.
+- 下一轮宜优先评估埃塞俄比亚象类遗骸、亚马孙食物遗存、佩滕王室墓葬，以及上期广西古人类研究是否值得独立立项。本补报不替代专题核证或正式入选决定。 / Priorities for separate eligibility review are the Ethiopian elephant context, the Amazonian food remains, the Petén tombs and the Guangxi study from the preceding digest. Publishing this digest is not a formal admission decision.
